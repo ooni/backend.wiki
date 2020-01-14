@@ -1,4 +1,4 @@
-# Handling a stuck pipeline
+# Handling a stuck pipeline due to slow rsync
 
 It has been quite common recently for the pipeline to get stuck during the rsync process. This can be detected because the `fetcher` task is still running, while the `hist_canning` workflow is marked as failed.
 
