@@ -1,0 +1,1 @@
+https://mon.ooni.nu/grafana/d/FNVKM2-Wk/api-and-amsdb\?orgId\=1\&refresh\=5m
