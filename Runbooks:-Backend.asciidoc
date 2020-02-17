@@ -1,0 +1,12 @@
+==== Traditional pipeline
+
+==== Fastpath
+
+==== Analysis tool
+
+==== Domain-input updater
+
+```
+ssh fastpath.ooni.nu
+$ domain_input_updater 2>&1 | tee domain_input_update.log 
+```
