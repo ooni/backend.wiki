@@ -23,3 +23,6 @@ Tip: sometimes you need to kill rsync a couple of times before it gets a socket 
 
 ![Screenshot 2020-01-14 at 17 04 56](https://user-images.githubusercontent.com/424620/72366861-635dbc00-36fb-11ea-9c39-18dce3e9ad62.png)
 ![Screenshot 2020-01-14 at 17 05 01](https://user-images.githubusercontent.com/424620/72366860-635dbc00-36fb-11ea-8c84-0735ddc3a9d6.png)
+
+![Screenshot 2020-02-20 at 14 33 39](https://user-images.githubusercontent.com/424620/74938337-1a7ddf00-53ee-11ea-92b2-3168fd8c20b8.png)
+
