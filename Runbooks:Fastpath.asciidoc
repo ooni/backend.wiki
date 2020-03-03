@@ -9,6 +9,9 @@ apt-cache show fastpath | grep Ver | head -n5
 sudo apt-get install fastpath
 ```
 
+#### Restart
+`sudo systemctl restart fastpath`
+
 #### Log monitoring
 
 ```
