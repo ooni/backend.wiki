@@ -14,3 +14,31 @@ sudo apt-get install fastpath
 ```
 sudo journalctl -f -u fastpath
 ```
+
+#### Monitoring dashboard
+
+https://mon.ooni.nu/grafana/d/0NwR3eUWz/fastpath?orgId=1&from=now-7d&to=now
+
+#### Investigate missing msmts
+
+```
+SELECT report_id, input, test_start_time, probe_cc, probe_asn 
+FROM measurement 
+LEFT OUTER JOIN input ON input.input_no = measurement.input_no     
+JOIN report ON report.report_no = measurement.report_no 
+WHERE 
+    NOT EXISTS ( 
+        SELECT                                                    
+        FROM                                           
+            fastpath fp                                  
+        WHERE                                            
+            measurement_start_time > NOW() - interval '48 hours' 
+            AND measurement_start_time <= NOW() 
+            AND fp.report_id = report.report_id                      
+            AND fp.test_name = report.test_name 
+            AND fp.input = input.input) 
+    AND measurement_start_time > NOW() - interval '48 hours' 
+    AND measurement_start_time <= NOW() 
+LIMIT 100; 
+```
+
