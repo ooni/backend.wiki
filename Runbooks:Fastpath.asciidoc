@@ -12,6 +12,17 @@ sudo apt-get install fastpath
 #### Restart
 `sudo systemctl restart fastpath`
 
+#### Rerun fastpath manually
+```
+ssh fastpath.ooni.nu
+sudo sudo -u fastpath /bin/bash; cd
+fastpath --help
+# rerun without overwriting:
+fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout
+# rerun and overwrite:
+fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --update
+```
+
 #### Log monitoring
 
 ```
