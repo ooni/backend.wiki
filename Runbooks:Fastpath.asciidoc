@@ -1,0 +1,16 @@
+### Fastpath runbook
+
+#### Manual deployment
+
+```
+ssh fastpath.ooni.nu
+sudo apt-get update
+apt-cache show fastpath | grep Ver | head -n5
+sudo apt-get install fastpath
+```
+
+#### Log monitoring
+
+```
+sudo journalctl -f -u fastpath
+```
