@@ -22,6 +22,8 @@ fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout
 # rerun and overwrite:
 fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --update
 ```
+The fastpath will pull cans from S3.
+The daemon (doing real-time processing) can keep running in the meantime.
 
 #### Log monitoring
 
