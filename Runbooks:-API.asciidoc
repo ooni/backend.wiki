@@ -1,11 +1,21 @@
 ## How to deploy a new API version
 
+### Using CI images
+
+Check https://hub.docker.com/r/openobservatory/api/tags
+Go to Deploy section
+
+### Using local builds
+
 * Build a new ooni/api docker image
 
 From inside `ooni/api` run:
 ```
 ooni/sysadmin/scripts/docker-build
 ```
+Go to Deploy section
+
+### Deploy
 
 It will build a docker image and upload it to docker hub.
 
