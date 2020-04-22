@@ -1,4 +1,14 @@
-# Creating empty bucket
+## Backend components
+
+Latest version on the internal/PR repository:
+
+![Bintray](https://img.shields.io/bintray/v/ooni/internal-pull-requests/fastpath?label=fastpath)
+
+![Bintray](https://img.shields.io/bintray/v/ooni/internal-pull-requests/analysis?label=analysis)
+
+![Bintray](https://img.shields.io/bintray/v/ooni/internal-pull-requests/detector?label=detector)
+
+## Creating empty bucket
 
 If for some reason the pipeline is unable to process data from a single daily bucket, you will have to, for consistency, create an empty bucket for the date it skipped.
 
