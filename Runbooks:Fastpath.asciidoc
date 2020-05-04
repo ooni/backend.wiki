@@ -15,12 +15,15 @@ sudo apt-get install fastpath
 #### Rerun fastpath manually
 ```
 ssh fastpath.ooni.nu
-sudo sudo -u fastpath /bin/bash; cd
+sudo sudo -u fastpath /bin/bash
+cd
 fastpath --help
-# rerun without overwriting:
-fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout
+# rerun without overwriting files on disk nor writing to database:
+fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --nossh --no-write-msmt --no-write-to-db
+# rerun without overwriting files on disk:
+fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --nossh --no-write-msmt 
 # rerun and overwrite:
-fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --update
+fastpath --start-day 2016-05-13 --end-day 2016-05-14 --stdout --update --nossh
 ```
 The fastpath will pull cans from S3.
 The daemon (doing real-time processing) can keep running in the meantime.
