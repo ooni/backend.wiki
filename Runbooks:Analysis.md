@@ -9,16 +9,16 @@ See https://github.com/ooni/pipeline/blob/master/af/analysis/analysis/analysis.p
 ssh fastpath.ooni.nu
 sudo apt-get update
 apt-cache show analysis | grep Ver | head -n5
-sudo apt-get install analysis
+sudo apt-get install analysis=<version>
 ```
 
-#### Restart
-`sudo systemctl restart analysis`
+#### Run manually
+`sudo systemctl restart ooni-update-counters.service`
 
 #### Log monitoring
 
 ```
-sudo journalctl -f -u analysis
+sudo journalctl -f --identifier analysis
 ```
 
 #### Monitoring dashboard
