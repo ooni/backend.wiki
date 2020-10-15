@@ -1,0 +1,10 @@
+=== Deploy new host
+
+Deploy host from https://cloud.digitalocean.com/projects/
+
+Create DNS "A" record <name>.ooni.org at https://ap.www.namecheap.com/
+
+On the sysadmin repo, ansible directory, add the host to the inventory
+
+Run with the root user::
+  ./play deploy-<foo>.yml -l <name>.ooni.org --diff -u root
