@@ -1,0 +1,21 @@
+
+
+[cols=",,,",options="header",]
+|===
+|Component |Build |Test |Production
+|API
+|image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/ooni-api?label=api[Bintray]
+| |
+
+|Fastpath
+|image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/fastpath?label=fastpath[Bintray]
+| |
+
+|Analysis
+|image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/analysis?label=analysis[Bintray]
+| |https://img.shields.io/badge/analysis-0.15~pr324–331-green
+
+|Detector
+|image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/detector?label=detector[Bintray]
+| |
+|===
