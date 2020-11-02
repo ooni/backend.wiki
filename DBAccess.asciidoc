@@ -2,11 +2,15 @@
 |===
 |User |Test |Production
 |readonly
-|P1
-|P1
+|ro
+|ro
 
 |shovel
-|P2
-|no password = local access only
+|rw
+|no password
+
+|api
+|?
+|?
 
 |===
