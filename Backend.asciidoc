@@ -6,17 +6,17 @@
 |API
 |image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/ooni-api?label=api[Bintray]
 |image:https://ams-pg-test.ooni.org/debian_badges/ooni-api.svg[]
-|
+|image:https://ams-pg.ooni.org/debian_badges/ooni-api.svg[]
 
 |Fastpath
 |image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/fastpath?label=fastpath[Bintray]
 |image:https://ams-pg-test.ooni.org/debian_badges/fastpath.svg[]
-|
+|image:https://ams-pg.ooni.org/debian_badges/fastpath.svg[]
 
 |Analysis
 |image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/analysis?label=analysis[Bintray]
 |image:https://ams-pg-test.ooni.org/debian_badges/analysis.svg[]
-|image:https://img.shields.io/badge/analysis-0.15~pr324–331-green[]
+|image:https://ams-pg.ooni.org/debian_badges/analysis.svg[]
 
 |Detector
 |image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/detector?label=detector[Bintray]
