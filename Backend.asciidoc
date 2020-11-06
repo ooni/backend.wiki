@@ -18,6 +18,6 @@
      
 |Detector     
 |image:https://img.shields.io/bintray/v/ooni/internal-pull-requests/detector?label=detector[Bintray]     
-|     
+| image:https://ams-pg-test.ooni.org/package_badges/detector.svg[]
 |     
 |===
