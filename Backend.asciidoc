@@ -21,3 +21,7 @@
 | image:https://ams-pg-test.ooni.org/package_badges/detector.svg[]
 |     
 |===
+
+
+#### ooniprobe-cli
+image::https://api.bintray.com/packages/ooni/ooniprobe-debian/ooniprobe/images/download.svg[link="https://bintray.com/ooni/ooniprobe-debian/ooniprobe/_latestVersion"]
