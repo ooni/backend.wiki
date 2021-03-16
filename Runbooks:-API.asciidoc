@@ -1,52 +1,22 @@
 ## How to deploy a new API version
 
-### Using CI images
+First deploy it to the testing API host:
 
-Check https://hub.docker.com/r/openobservatory/api/tags
-Go to Deploy section
-
-### Using local builds
-
-* Build a new ooni/api docker image
-
-From inside `ooni/api` run:
 ```
-ooni/sysadmin/scripts/docker-build
-```
-Go to Deploy section
-
-### Deploy
-
-It will build a docker image and upload it to docker hub.
-
-* From inside `ooni/sysadmin` edit `oomsm_tag` inside of `ansible/roles/ooni-measurements/vars/main.yml` (https://github.com/ooni/sysadmin/blob/master/ansible/roles/ooni-measurements/vars/main.yml#L3) with the version of the docker image
-
-* Commit this change and push to `ooni/sysadmin`
-
-* Run from inside `ooni/sysadmin/ansible`: `./play deploy-api.yml -t api`
-
-* Connect to https://api.ooni.io/api/v1/measurements and check that everything works
-
-## Checking logs
-
-```ssh ams-api.ooni.nu
-sudo journalctl -f CONTAINER_NAME=oomsm-web
+ssh ams-pg-test.ooni.org
+sudo apt-get update
+apt-cache show ooni-api | grep Ver | head -n5
+sudo apt-get install ooni-api
 ```
 
-The following key-value pairs are set: 
-```
-    CONTAINER_NAME=oomsm-web
-    CONTAINER_TAG=api-20200309-b63f75ac
-    IMAGE_NAME=openobservatory/api:20200309-b63f75ac
-```
+Check that everything is working as expected on the testing host.
 
-Example truncated output:
-
-```Mar 16 12:55:07 ams-api.ooni.nu api-20200309-b63f75ac[10997]: [2020-03-16 12:55:07,622] ERROR in views: Unhandled error occurred, sqlalchemy.exc.InternalError: (psycopg2.InternalError) terminating connection due to idle-in-transaction timeout
-Mar 16 12:55:07 ams-api.ooni.nu api-20200309-b63f75ac[10997]: server closed the connection unexpectedly
-Mar 16 12:55:07 ams-api.ooni.nu api-20200309-b63f75ac[10997]:         This probably means the server terminated abnormally
-Mar 16 12:55:07 ams-api.ooni.nu api-20200309-b63f75ac[10997]:         before or while processing the request.
-Mar 16 12:55:07 ams-api.ooni.nu api-20200309-b63f75ac[10997]:  [SQL: 'SELECT coalesce ...
+Then deploy on production:
+```
+ssh ams-pg.ooni.org
+sudo apt-get update
+apt-cache show ooni-api | grep Ver | head -n5
+sudo apt-get install ooni-api
 ```
 
 ## Monitoring
