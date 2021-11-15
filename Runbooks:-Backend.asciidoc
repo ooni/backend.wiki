@@ -1,5 +1,3 @@
-==== Traditional pipeline
-
 ==== Fastpath
 
 ==== Analysis tool
