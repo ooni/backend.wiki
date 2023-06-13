@@ -17,6 +17,8 @@ Roles: @probe, @backend, @media
 
 @backend: monitor https://jupyter.ooni.org/view/notebooks/jupycron/autorun_android_probe_release.html frequently during the first 24h and report any drop on Slack
 
-@probe: release the probe for all users
+@probe: wait at least 24h then release the probe for all users
 
 @backend: monitor https://jupyter.ooni.org/view/notebooks/jupycron/autorun_android_probe_release.html daily for 14 days and report any drop on Slack
+
+@probe: wait at least 24h then poke @media to announce the release
