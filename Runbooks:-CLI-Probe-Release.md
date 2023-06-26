@@ -9,7 +9,7 @@ Roles: @probe, @backend, @media
 
 @probe: drive the process involving the other teams as needed. Create calendar events to track the next steps. Run the probe checklist and review the CI.
 
-@backend: review https://jupyter.ooni.org/view/notebooks/jupycron/autorun_cli_probe_release.html and https://grafana.ooni.org/d/l-MQSGonk/api-and-fastpath-multihost?orgId=1&refresh=5s&var-avgspan=8h&var-host=backend-fsn.ooni.org&from=now-30d&to=now for long-term trends
+@backend: review [jupyter](https://jupyter.ooni.org/view/notebooks/jupycron/autorun_cli_probe_release.html) and https://grafana.ooni.org/d/l-MQSGonk/api-and-fastpath-multihost?orgId=1&refresh=5s&var-avgspan=8h&var-host=backend-fsn.ooni.org&from=now-30d&to=now for long-term trends
 
 #### Release
 
@@ -19,6 +19,6 @@ Roles: @probe, @backend, @media
 
 @probe: wait at least 24h then release the probe for all users
 
-@backend: monitor https://jupyter.ooni.org/view/notebooks/jupycron/autorun_cli_probe_release.html daily for 14 days and report any drop on Slack
+@backend: monitor [jupyter](https://jupyter.ooni.org/view/notebooks/jupycron/autorun_cli_probe_release.html) daily for 14 days and report any drop on Slack
 
 @probe: wait at least 24h then poke @media to announce the release
